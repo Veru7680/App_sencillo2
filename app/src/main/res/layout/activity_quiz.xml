@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvScore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Puntuación: 0/5"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvQuestion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pregunta 1: ¿?"
+        android:textSize="20sp"
+        android:textColor="#333333"
+        android:padding="15dp"
+        android:background="#E3F2FD"
+        android:layout_marginBottom="30dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgOptions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp">
+
+        <RadioButton
+            android:id="@+id/rbOption1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A) Opción 1"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:buttonTint="#2196F3"/>
+
+        <RadioButton
+            android:id="@+id/rbOption2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="B) Opción 2"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:buttonTint="#2196F3"/>
+
+        <RadioButton
+            android:id="@+id/rbOption3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="C) Opción 3"
+            android:textSize="16sp"
+            android:layout_marginBottom="10dp"
+            android:padding="12dp"
+            android:buttonTint="#2196F3"/>
+
+        <RadioButton
+            android:id="@+id/rbOption4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="D) Opción 4"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:buttonTint="#2196F3"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIGUIENTE"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="15dp"
+        android:background="#4CAF50"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
